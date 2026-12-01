@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5fb;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+ 
+.login-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+ 
+.login-logo {
+  color: #1769d2;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+ 
+.login-card h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 10px;
+}
+ 
+.login-subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+ 
+.form-group {
+  margin-bottom: 20px;
+}
+ 
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+ 
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+ 
+.form-group input:focus {
+  border-color: #1769d2;
+}
+ 
+.password-wrapper {
+  position: relative;
+}
+ 
+.password-wrapper input {
+  padding-right: 65px;
+}
+ 
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #1769d2;
+  cursor: pointer;
+}
+ 
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 25px;
+  gap: 8px;
+}
+ 
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+ 
+.login-options a,
+.signup-text a {
+  color: #1769d2;
+  text-decoration: none;
+}
+ 
+.login-options a:hover,
+.signup-text a:hover {
+  text-decoration: underline;
+}
+ 
+.login-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1769d2;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ 
+.login-button:hover {
+  background: #1052a8;
+}
+ 
+.signup-text {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #666;
+}
